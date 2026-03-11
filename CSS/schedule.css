@@ -1,0 +1,640 @@
+/* Reusing the styles from the main page */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Helvetica', 'Arial', sans-serif;
+    }
+    
+    body {
+      background-color: #f5f5f5;
+      color: #333;
+    }
+    
+    a {
+      text-decoration: none;
+      color: #333;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+    
+    /* Header styles */
+    header {
+      background-color: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    
+    .header-top {
+      background-color: #cf0000;
+      padding: 10px 0;
+      text-align: right;
+    }
+    
+    .header-top a {
+      color: white;
+      margin-left: 15px;
+      font-size: 12px;
+    }
+    
+    .logo-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+    }
+    
+    .logo img {
+      height: 60px;
+    }
+    
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+    
+    nav ul li {
+      margin-left: 20px;
+      position: relative;
+    }
+    
+    nav ul li a {
+      font-weight: bold;
+      padding: 10px 5px;
+      display: block;
+      transition: color 0.3s;
+    }
+    
+    nav ul li a:hover {
+      color: #cf0000;
+    }
+
+    nav ul li a.active {
+      color: #cf0000;
+      border-bottom: 2px solid #cf0000;
+    }
+    
+    /* Section title styles */
+    .section-title {
+      text-align: center;
+      margin: 40px 0 30px;
+      position: relative;
+    }
+    
+    .section-title h2 {
+      display: inline-block;
+      background-color: #fff;
+      padding: 0 20px;
+      position: relative;
+      z-index: 1;
+      color: #cf0000;
+    }
+    
+    .section-title:after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background-color: #ddd;
+      z-index: 0;
+    }
+
+    /* Schedule table styles */
+    .schedule-table {
+      width: 100%;
+      background-color: #fff;
+      border-radius: 5px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      margin-bottom: 40px;
+    }
+
+    .schedule-table table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .schedule-table th, 
+    .schedule-table td {
+      padding: 15px 10px;
+      text-align: left;
+      border-bottom: 1px solid #eee;
+    }
+
+    .schedule-table th {
+      background-color: #f9f9f9;
+      font-weight: bold;
+      color: #cf0000;
+    }
+
+    .schedule-filter {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+
+    .schedule-filter button {
+      margin: 0 10px;
+      padding: 10px 20px;
+      background-color: #f5f5f5;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .schedule-filter button.active,
+    .schedule-filter button:hover {
+      background-color: #cf0000;
+      color: white;
+    }
+
+    /* Footer styles (same as main page) */
+    footer {
+      background-color: #222;
+      color: #fff;
+      padding: 40px 0 20px;
+    }
+    
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+    
+    .footer-column h3 {
+      color: #cf0000;
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+    
+    .footer-column ul {
+      list-style: none;
+    }
+    
+    .footer-column ul li {
+      margin-bottom: 10px;
+    }
+    
+    .footer-column ul li a {
+      color: #ccc;
+      transition: color 0.3s;
+    }
+    
+    .footer-column ul li a:hover {
+      color: #fff;
+    }
+    
+    .social-icons {
+      display: flex;
+      gap: 10px;
+      margin-top: 15px;
+    }
+    
+    .social-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.3s;
+    }
+    
+    .social-icon svg{
+      color: #fff;
+    }
+
+    .social-icon svg:hover{
+      color: red;
+    }
+    
+    .copyright {
+      text-align: center;
+      font-size: 12px;
+      color: #777;
+      padding-top: 20px;
+      border-top: 1px solid #333;
+    }
+
+    .ticket-info {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 5px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+
+    .ticket-button {
+      display: inline-block;
+      background-color: #cf0000;
+      color: white;
+      padding: 10px 30px;
+      border-radius: 30px;
+      font-weight: bold;
+      margin-top: 15px;
+      transition: background-color 0.3s;
+    }
+
+    .ticket-button:hover {
+      background-color: #a30000;
+    }
+
+     /* Modal Styles */
+     .modal {
+      display: none;
+      position: fixed;
+      z-index: 1100;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: rgba(0,0,0,0.5);
+    }
+
+    .modal-content {
+      background-color: #fefefe;
+      margin: 10% auto;
+      padding: 20px;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 1200px;
+      position: relative;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .modal-close {
+      color: #aaa;
+      float: right;
+      font-size: 28px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      color: #cf0000;
+    }
+
+    .modal-header {
+      border-bottom: 1px solid #eee;
+      padding-bottom: 15px;
+      margin-bottom: 20px;
+    }
+
+    /* Update Modal Body Layout */
+    .modal-body {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+      position: relative;
+    }
+    
+    .left-column {
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .modal-body img {
+        width: 100%;
+        max-width: 550px;
+        border-radius: 5px;
+        object-fit: cover;
+        margin: 0 auto 20px;
+        display: block;
+    }
+
+    .modal-details {
+      color: #333;
+    }
+
+    .modal-details h2 {
+      color: #cf0000;
+      margin-bottom: 15px;
+    }
+
+    .modal-details p {
+      margin-bottom: 10px;
+    }
+
+    .modal-cta {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 20px;
+    }
+
+    .modal-ticket-btn {
+      background-color: #cf0000;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+
+    .modal-ticket-btn:hover {
+      background-color: #a30000;
+    }
+
+    /* Additional styles for member list */
+    .modal-members {
+        margin-top: 0;
+        border-top: none;
+        padding-top: 0;
+        max-height: 500px;
+        overflow-y: auto;
+    }
+
+    .modal-members h3 {
+      color: #cf0000;
+      margin-bottom: 10px;
+    }
+
+    .member-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+        gap: 15px;
+    }
+    
+    .member-card {
+        text-align: center;
+        background-color: #f9f9f9;
+        padding: 15px;
+        border-radius: 5px;
+        transition: background-color 0.3s;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .member-card:hover {
+      background-color: #f0f0f0;
+    }
+
+    .member-card img {
+        width: 100%;
+        height: 205px;
+        border-radius: 5px;
+        object-fit: cover;
+        margin-bottom: 5px;
+    }
+
+    .member-card p {
+        font-size: 0.9em;
+        margin-top: 5px;
+        color: #333;
+    }
+    
+    nav ul li a.active {
+      color: #cf0000;
+      border-bottom: 2px solid #cf0000;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 30px;
+      height: 20px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .hamburger span {
+      width: 100%;
+      height: 3px;
+      background-color: #333;
+      transition: all 0.3s ease;
+    }
+
+    .hamburger.active span:nth-child(1) {
+      transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .hamburger.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3) {
+      transform: rotate(-45deg) translate(7px,-7px);
+    }
+
+    @media (max-width: 768px) {
+        .modal-body {
+           grid-template-columns: 1fr;
+      }
+
+        .logo-nav {
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: center;
+          padding: 10px;
+          flex-wrap: row wrap;
+      }
+
+      .logo img {
+        height: 30px;
+      }
+    
+      .hamburger {
+          display: flex;
+          margin-left: auto;
+      }
+      
+      nav {
+          display: none;
+          width: 100%;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          background-color: #fff;
+          box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+          z-index: 1000;
+      }
+      
+      nav.active {
+          display: block;
+      }
+      
+      nav ul {
+          flex-direction: column;
+          padding: 10px 0;
+      }
+      
+      nav ul li {
+          margin: 10px 0;
+          text-align: center;
+      }
+      
+      nav ul li a {
+          padding: 10px 20px;
+      }
+
+      .modal-members {
+        max-height: none;
+      }
+
+      .member-card img {
+        height: 150px;
+      }
+
+      /* Modal adjustments for mobile */
+      .modal-content {
+          margin: 5% auto;
+          width: 95%;
+          max-width: 95%;
+          padding: 15px;
+          max-height: 90vh;
+          overflow-y: auto;
+      }
+
+      .modal-body {
+          grid-template-columns: 1fr;
+          gap: 15px;
+      }
+
+      .left-column {
+          display: flex;
+          flex-direction: column;
+      }
+
+      .modal-body img {
+          width: 100%;
+          max-width: 100%;
+          height: auto;
+          margin-bottom: 15px;
+      }
+
+      /* Member section becomes scrollable */
+      .modal-members {
+          max-height: none;
+          overflow-y: visible;
+          margin-top: 20px;
+          padding-top: 20px;
+          border-top: 1px solid #eee;
+      }
+
+      .modal-members h3 {
+          font-size: 18px;
+          margin-bottom: 15px;
+          position: sticky;
+          top: 0;
+          background-color: #fefefe;
+          padding: 10px 0;
+          z-index: 10;
+      }
+
+      /* 3 column grid for members on mobile */
+      .member-grid {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 8px;
+      }
+
+      .member-card {
+          padding: 8px;
+          background-color: #f9f9f9;
+          border-radius: 5px;
+      }
+
+      .member-card img {
+          width: 100%;
+          height: 180px;
+          object-fit: cover;
+          border-radius: 5px;
+          margin-bottom: 5px;
+      }
+
+      .member-card p {
+          font-size: 12px;
+          text-align: center;
+          margin-top: 3px;
+          font-weight: 500;
+      }
+
+      /* Modal header adjustments */
+      .modal-header h2 {
+          font-size: 18px;
+      }
+
+      .modal-close {
+          font-size: 32px;
+          line-height: 1;
+      }
+
+      /* Modal details adjustments */
+      .modal-details {
+          margin-bottom: 15px;
+      }
+
+      .modal-details p {
+          font-size: 14px;
+          margin-bottom: 8px;
+      }
+
+      .modal-ticket-btn {
+          width: 100%;
+          text-align: center;
+          padding: 12px 20px;
+          font-size: 16px;
+      }
+
+      .modal-cta {
+          margin-top: 15px;
+      }
+
+      /* Ensure body doesn't scroll when modal is open */
+      body.modal-open {
+          overflow: hidden;
+          position: fixed;
+          width: 100%;
+          height: 100%;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .schedule-table td, 
+      .schedule-table th {
+        padding: 10px 5px;
+        font-size: 14px;
+      }
+
+      .schedule-filter button {
+        padding: 8px 15px;
+        margin: 0 5px;
+      }
+    }
+
+    /* Additional adjustments for very small screens */
+    @media (max-width: 480px) {
+        .modal-content {
+            margin: 10% auto;
+            width: 98%;
+            padding: 12px;
+        }
+
+        .member-card img {
+            height: 130px;
+        }
+
+        .modal-header h2 {
+            font-size: 16px;
+        }
+
+        .member-card p {
+            font-size: 11px;
+        }
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+  
